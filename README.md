@@ -755,3 +755,7 @@ Implemented:
 ## License
 
 Add the repository's intended open-source or proprietary license here before public release.
+
+---
+
+Portfolio: [Medical Claim AI engineering case study](https://santhoshkumarn.vercel.app/#medical-claim-ai).
