@@ -1,4 +1,6 @@
-fastapi
+# Keep telemetry API aligned with FastAPI until upstream fixes positional logger arguments.
+fastapi==0.165.1
+opentelemetry-api>=1.44.0,<1.46.0
 uvicorn[standard]
 sqlalchemy
 psycopg2-binary
